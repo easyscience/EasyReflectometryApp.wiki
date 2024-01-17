@@ -30,7 +30,8 @@ Push to any branch triggers:
 Push to `main` triggers:
 1. The documentation build and deploy pipeline
    - `documentation_build.yml`
-   - This produces the sphinx documentation and push it to `gh-pages` branch
+   - Produce the sphinx documentation 
+   - Push the produced documentation to `gh-pages` branch
 
 
 
