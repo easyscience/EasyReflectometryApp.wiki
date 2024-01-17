@@ -1,19 +1,21 @@
 # Protocol
 To release a new version of the code the following should be executed:
-1. Make a `pre-release` branch from `develop` to prepare the release
-    - Remove any non release naming in `pyproject.toml`
-    - Remove any non release naming in `INSTALLATION.md` for public homepage to point to released version
-    - Eventual other corrections
-2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
-3. After merge
+1. Decide the new release nr `x.y.z` (fx. `1.7.2`)
+2. Make a `pre-release` branch from `develop` to prepare the release
+    - Use release version in `pyproject.toml`
+    - Use release version `INSTALLATION.md` for public homepage to point to released version
+    - Use release version in `CHANGELOG.md`
+3. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
+4. After merge
     - Make sure the `build_executable` pipeline was successful
     - Make sure the `snapcraft` pipeline was successful
     - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
-4. Delete `pre-release`
-5. Merge `main` into `develop`
-    - Reintroduce non release naming in `pyproject.toml`
-    - Reintroduce non release naming in `INSTALLATION.md` for public homepage to point to released version
-6. On GitHub create a new release in hand
+5. On GitHub create a new release in hand
+6. Delete `pre-release`
+7. Merge `main` into `develop`
+    - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-beta`)
+    - Increase patch version and reintroduce non release naming in `INSTALLATION.md` (fx. `1.7.3-beta`)
+    - Add entry for the next release in `CHANGELOG.md`
 
 # What happens
 Push to any branch triggers:
