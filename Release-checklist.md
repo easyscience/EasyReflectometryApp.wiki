@@ -5,6 +5,7 @@ To release a new version of the code the following should be executed:
     - Use release version in `pyproject.toml`
     - Use release version `INSTALLATION.md` for public homepage to point to released version
     - Use release version in `CHANGELOG.md`
+    - Use release version in `README.md`
 3. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
 4. After merge
     - Make sure the `build_executable` pipeline was successful
