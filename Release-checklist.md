@@ -6,7 +6,8 @@ To release a new version of the code the following should be executed:
     - Eventual other corrections
 2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
 3. After merge
-    - Make sure the `publish` pipeline was successful
+    - Make sure the `build_executable` pipeline was successful
+    - Make sure the `snapcraft` pipeline was successful
     - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
 4. Delete `pre-release`
 5. Merge `main` into `develop`
