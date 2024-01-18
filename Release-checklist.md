@@ -33,8 +33,8 @@ Push to any branch triggers:
        - For `main` branch the artifact is goes to `stable`
 
 Push to `main` triggers:
-1. The documentation build and deploy pipeline
-   - `documentation_build.yml`
+1. The dev documentation build pipeline
+   - `documentation-build.yml`
    - Produce the sphinx documentation 
    - Push the produced documentation to `gh-pages` branch
 
