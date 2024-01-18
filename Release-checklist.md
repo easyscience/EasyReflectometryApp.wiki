@@ -14,7 +14,7 @@ To release a new version of the code the following should be executed:
 5. On GitHub create a new release in hand
 6. Delete `pre-release`
 7. Merge `main` into `develop`
-    - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-beta`)
+    - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
     - Add entry for the next release in `CHANGELOG.md`
 
 # What happens
