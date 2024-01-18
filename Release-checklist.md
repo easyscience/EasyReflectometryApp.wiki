@@ -8,8 +8,8 @@ To release a new version of the code the following should be executed:
     - Use release version in `README.md`
 3. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
 4. After merge
-    - Make sure the `build_executable` pipeline was successful
-    - Make sure the `snapcraft` pipeline was successful
+    - Make sure the `macos-windows-build` pipeline was successful
+    - Make sure the `linux-build` pipeline was successful
     - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
 5. On GitHub create a new release in hand
 6. Delete `pre-release`
