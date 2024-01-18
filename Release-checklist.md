@@ -20,11 +20,13 @@ To release a new version of the code the following should be executed:
 # What happens
 Push to any branch triggers:
 1. A build and publish pipeline
-    - `build_executable.yml`
+    - `macos-windows-build.yml`
     - Produce artifacts for Windows and Mac-OS
-    - Upload artifacts to FTP server
+    - For `main`
+      - Upload offline artifacts to GitHub
+      - Upload online artifacts to FTP server
 2. A build and publish pipeline
-    - `snapcraft.yml`
+    - `linux-build.yml`
     - Produce artifact for Linux
     - Upload artifact to snapcraft
        - For `development` branch the artifact goes to `beta`
