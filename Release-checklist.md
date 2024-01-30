@@ -15,10 +15,10 @@ To release a new version of the code the following should be executed:
 6. Merge `main` into `develop`
     - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
     - Add entry for the next release in `CHANGELOG.md`
-7. On GitHub create a new release in hand
+7. On GitHub create a new release in hand (SHOULD BE AUTOMATED)
     - From action `Build Snap Image for Ubuntu Linux` download artifact, 1 zip file
     - From action `Build Executable for MacOS and Windows` download artifacts, 2 zip files
-    - Extract 3 zip files and upload to the 
+    - Extract 3 zip files and upload to the tagged release
 
 
 # What happens
