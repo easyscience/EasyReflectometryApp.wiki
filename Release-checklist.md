@@ -11,11 +11,15 @@ To release a new version of the code the following should be executed:
     - Make sure the `macos-windows-build` pipeline was successful
     - Make sure the `linux-build` pipeline was successful
     - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
-5. On GitHub create a new release in hand
-6. Delete `pre-release`
-7. Merge `main` into `develop`
+5. Delete `pre-release`
+6. Merge `main` into `develop`
     - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
     - Add entry for the next release in `CHANGELOG.md`
+7. On GitHub create a new release in hand
+    - Upload produced artifact for Linux
+    - Upload produced artifact for MacOS
+    - Upload produced artifact for Windows
+
 
 # What happens
 Push to any branch triggers:
