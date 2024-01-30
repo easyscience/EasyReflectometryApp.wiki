@@ -39,4 +39,4 @@ Push to `main` triggers:
    - Push the produced documentation to `gh-pages` branch
 
 
-
+Inspired by: https://github.com/easyScience/easyDiffractionApp/discussions/247
