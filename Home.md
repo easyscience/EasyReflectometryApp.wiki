@@ -1,6 +1,6 @@
 Welcome to the EasyReflectometryApp wiki!
 
-The produced artifacts can be downloaded by the public from:
+The public might download the produced artifacts from:
 https://easyreflectometry.org/
 
 
