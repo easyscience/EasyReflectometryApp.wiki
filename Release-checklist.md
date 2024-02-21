@@ -19,7 +19,7 @@ To release a new version of the code the following should be executed:
     - From action `Build Snap Image for Ubuntu Linux` download artifact, 1 zip file
     - From action `Build Executable for MacOS and Windows` download artifacts, 2 zip files
     - Extract 3 zip files and upload to the tagged release
-
+8. Update repo for public webpage: https://github.com/easyScience/EasyReflectometryWww
 
 # What happens
 Push to any branch triggers:
