@@ -10,11 +10,12 @@ To release a new version of the code the following should be executed:
     - Make sure the `macos-windows-build` pipeline was successful
     - Make sure the `linux-build` pipeline was successful
     - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
-5. Delete `pre-release`
-6. Merge `main` into `develop`
+5. Run the tests described on: https://github.com/easyScience/EasyReflectometryApp/wiki/Testing-in-Hand
+6. Delete `pre-release`
+7. Merge `main` into `develop`
     - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
     - Add entry for the next release in `CHANGELOG.md`
-7. On GitHub create a new release in hand (SHOULD BE AUTOMATED)
+8. On GitHub create a new release in hand (SHOULD BE AUTOMATED)
     - From action `Build Snap Image for Ubuntu Linux` download artifact, 1 zip file
     - From action `Build Executable for MacOS and Windows` download artifacts, 2 zip files
     - Extract 3 zip files and upload to the tagged release using the following naming:
@@ -22,7 +23,7 @@ To release a new version of the code the following should be executed:
        - `EasyReflectometry_Windows_x86-32_<tag>.exe` (fx. `EasyReflectometry_Windows_x86-32_v1.7.2.exe`)
        - `easyreflectometry_<tag>_amd64.snap` (fx. `easyreflectometry_v1.7.2_amd64.snap`)
 
-8. Update repo for public webpage: https://github.com/easyScience/EasyReflectometryWww
+9. Update repo for public webpage: https://github.com/easyScience/EasyReflectometryWww
 
 # What happens
 Push to any branch triggers:
