@@ -4,3 +4,45 @@ Run the installation
 
 Start the installed application
 
+# No data loaded
+## Home
+- Click "Start"
+
+## Project
+- Click "Continue without a project"
+
+## Sample
+- Click "Experiment" pane
+
+## Content:
+![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/5227274f-3b54-4cf8-93f4-c50115ff43d7)
+
+## Experiment
+- Click "Continue without experiment data"
+
+## Other tests
+Ensure that "Analysis" and "Summary" panes are clickable
+
+Click "Reset to initial state" in upper left corner
+
+# Load data
+Download this project file
+[project.json](https://github.com/easyScience/EasyReflectometryApp/files/14374279/project.json)
+
+## Home
+- Click "Start"
+
+## Project
+- Click "Open an existing project"
+- Load the downloaded project file
+
+## Analysis
+- Enable fir of parameter 7 (Air-D2O-Si Layer Thickness)
+- Enable fir of parameter 8 (Air-D2O-Si Layer Roughness)
+- Click "Start fitting"
+
+## Before:
+![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/93e1beef-640f-48a8-ac66-95538f9864a1)
+After:
+![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/b62d31d2-6318-419b-b922-8eac13d7abe5)
+
