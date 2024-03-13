@@ -19,12 +19,15 @@ To release a new version of the code the following should be executed:
   - Type: Annotated
 8. On GitHub create a new release in hand (SHOULD BE AUTOMATED)
   - Under `Releases` on repo main page click `Create a new release`
-  - Click the `Releases`
-  - Ensure macOS naming `EasyReflectometry_macOS_x86-64_<tag>.zip` (fx. `EasyReflectometry_macOS_x86-64_v1.7.2.zip`)
-  - Download the Windows EasyReflectometry asset
+  - Click the `Tags`
+  - Click on the new tag
+  - Click `Make release from tag`
+9. Add artifacts to the Release
+  - Download the EasyReflectometry assets
   - Extract and use the following naming:
-     - `EasyReflectometry_Windows_x86-32_<tag>.exe` (fx. `EasyReflectometry_Windows_x86-32_v1.7.2.exe`)
-  - Replace the Windows EasyReflectometry asset
+     - Windows `EasyReflectometry_Windows_x86-32_<tag>.exe` (fx. `EasyReflectometry_Windows_x86-32_v1.7.2.exe`)
+     - MacOS `EasyReflectometry_macOS_x86-64_<tag>.zip` (fx. `EasyReflectometry_macOS_x86-64_v1.7.2.zip`)
+  - Add the EasyReflectometry assets
 9. Do release procedure for public webpage https://github.com/easyScience/EasyReflectometryWww/wiki/Release-checklist
 
 # What happens
