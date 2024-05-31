@@ -28,7 +28,7 @@ Click "Reset to initial state" in upper left corner
 
 # Load data
 Download this project file
-[project.json](https://github.com/easyScience/EasyReflectometryApp/files/14374279/project.json)
+[project.json for v0.0.9](https://github.com/easyScience/EasyReflectometryApp/files/14374279/project.json)
 
 ## Home
 - Click "Start"
