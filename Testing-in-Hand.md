@@ -15,8 +15,16 @@ Start the installed application
 ## Sample
 - Click "Experiment" pane
 
-## Content:
+### Displayed content:
 ![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/5227274f-3b54-4cf8-93f4-c50115ff43d7)
+
+### Surfactant table
+- Change type of `Superphase` from Multi-layer to `Surfactant Layer`
+![image](https://github.com/user-attachments/assets/b2942c5f-d484-4990-9998-20faa225b72c)
+
+- Confirm that the surfactant table displays correctly
+- Confirm graph change
+![image](https://github.com/user-attachments/assets/b393fe99-f97e-4f32-9283-c715173eefb8)
 
 ## Experiment
 - Click "Continue without experiment data"
