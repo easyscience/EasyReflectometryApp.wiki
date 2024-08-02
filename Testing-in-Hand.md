@@ -24,7 +24,7 @@ Start the installed application
 
 - Confirm that the surfactant table displays correctly
 - Confirm graph change
-![image](https://github.com/user-attachments/assets/b393fe99-f97e-4f32-9283-c715173eefb8)
+![image](https://github.com/user-attachments/assets/cdda9a2d-dc59-445c-be19-d291322017a8)
 
 ## Experiment
 - Click "Continue without experiment data"
