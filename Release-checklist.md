@@ -7,7 +7,7 @@ To release a new version of the code the following should be executed.  In the e
         - `pyproject.toml`
         - `INSTALLATION.md` for public homepage to point to released version
         - `CHANGELOG.md`
-        - You can do change directly on Github page and bypass rules
+        - You can do change directly on Github page, press (`.`) on the page for the repo
 3. Tag commit on `master`
     - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
     - Type: Annotated
