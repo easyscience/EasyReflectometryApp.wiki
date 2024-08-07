@@ -20,6 +20,7 @@ To release a new version of the code the following should be executed.  In the e
     - Click the `Tags`
     - Click on the new tag
     - Click `Make release from tag`
+    - Click `Generate elease notes`
 7. Add artifacts to the Release
     - Download the EasyReflectometry assets
     - Extract and use the following naming:
