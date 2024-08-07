@@ -1,18 +1,20 @@
 # Protocol
-To release a new version of the code the following should be executed:
-1. Decide the new release nr `x.y.z` (fx. `1.7.2`)
-2. Make a `pre-release` branch from `develop` to prepare the release
-     - Use release version in `pyproject.toml`
-     - Use release version `INSTALLATION.md` for public homepage to point to released version
-     - Use release version in `CHANGELOG.md`
-3. Make a PR for `pre-release` -> `master`, merge with **Create a merge commit** strategy to to keep the merges into develop
-4. After merge
-     - Make sure the `macos-windows-build` pipeline was successful
-     - Make sure the `linux-build` pipeline was successful
-     - Run tests described on: https://github.com/easyScience/EasyReflectometryApp/wiki/Testing-in-Hand
-5. Tag commit
-     - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
-     - Type: Annotated
+To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`):
+1. Make a PR for `developemnt` -> `master`
+    - merge with **Create a merge commit** strategy to keep all commits
+2. After merge
+    - On master make a commit with new version number in
+        - `pyproject.toml`
+        - `INSTALLATION.md` for public homepage to point to released version
+        - `CHANGELOG.md`
+        - You can do change directly on Github page and bypass rules
+3. Tag commit on `master`
+    - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
+    - Type: Annotated
+4. Under `Actions` on the GitHub Repo page make sure following pipelines were successful
+    - `macos-windows-build` pipeline was successful
+    - `linux-build` pipeline was successful
+5. Run tests described on: https://github.com/easyScience/EasyReflectometryApp/wiki/Testing-in-Hand
 6. On GitHub create a new release in hand (SHOULD BE AUTOMATED)
     - Under `Releases` on repo main page click `Create a new release`
     - Click the `Tags`
@@ -29,6 +31,7 @@ To release a new version of the code the following should be executed:
 10. Merge `master` into `develop`
      - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
      - Add entry for the next release in `CHANGELOG.md`
+
 # What happens
 Push to any branch triggers:
 1. A build and publish pipeline
