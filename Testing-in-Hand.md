@@ -37,9 +37,7 @@ Click "Reset to initial state" in upper left corner
 
 # Load data
 Download this project file
-- [project_v0_0_3.json](https://github.com/user-attachments/files/15514019/project_v0_0_3.json)
-- [project_v0_0_5.json](https://github.com/user-attachments/files/15514013/project_v0_0_5.json)
-- [project_app_v0_0_10.json](https://github.com/user-attachments/files/15513977/project_app_v0_0_10.json)
+- [EasyReflectometry Lib 1.0.2 (project_app_v0_0_10.json)](https://github.com/user-attachments/files/15513977/project_app_v0_0_10.json)
 
 
 ## Home
