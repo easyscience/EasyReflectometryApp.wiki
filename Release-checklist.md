@@ -3,7 +3,7 @@ To release a new version of the code the following should be executed.  In the e
 1. Make a PR for `developemnt` -> `master`
     - merge with **Create a merge commit** strategy to keep all commits
 2. After merge
-    - On master make a commit with new version number in
+    - On master make a commit with new version number (`1.7.2`) in
         - `pyproject.toml`
         - `INSTALLATION.md` for public homepage to point to released version
         - `CHANGELOG.md`
