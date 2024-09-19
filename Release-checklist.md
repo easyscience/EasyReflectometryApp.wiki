@@ -1,13 +1,14 @@
 # Protocol
 To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`):
-1. Make a PR for `developemnt` -> `master`
+
+- On `development` make a "temporary" branch with new version number (`1.7.2`) in
+    - `pyproject.toml`
+    - `INSTALLATION.md` for public homepage to point to released version
+    - `CHANGELOG.md`
+    - Squash merge into branch into `development`
+
+1. Make a PR for `development` -> `master`
     - merge with **Create a merge commit** strategy to keep all commits
-2. After merge
-    - On master make a commit with new version number (`1.7.2`) in
-        - `pyproject.toml`
-        - `INSTALLATION.md` for public homepage to point to released version
-        - `CHANGELOG.md`
-        - You can do change directly on Github page, press (`.`) on the page for the repo
 3. Tag commit on `master`
     - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
     - Type: Annotated
@@ -28,10 +29,6 @@ To release a new version of the code the following should be executed.  In the e
        - MacOS `EasyReflectometry_macOS_x86-64_<tag>.zip` (fx. `EasyReflectometry_macOS_x86-64_v1.7.2.zip`)
     - Add the EasyReflectometry assets
 8. Do release procedure for public webpage https://github.com/easyScience/EasyReflectometryWww/wiki/Release-checklist
-9. Delete `pre-release`
-10. Merge `master` into `develop`
-     - Increase patch version and reintroduce non release naming in `pyproject.toml` (fx. `1.7.3-dev`)
-     - Add entry for the next release in `CHANGELOG.md`
 
 # What happens
 Push to any branch triggers:
