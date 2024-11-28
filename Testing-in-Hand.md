@@ -37,30 +37,42 @@ Click the SLD Tab in the graph window
 - Click "Continue"
 
 ## Other tests
-Ensure that "Analysis" and "Summary" panes are clickable
+Ensure that "Analysis" and then "Summary" panes are clickable
 
 Click "Reset to initial state" in upper left corner
 
 
-# Load data
-Download this project file
-- [EasyReflectometry Lib 1.0.2 (project_app_v0_0_10.json)](https://github.com/user-attachments/files/15513977/project_app_v0_0_10.json)
+# Download data
+Download this experiment file
+- [experiment.txt](https://github.com/user-attachments/files/17948879/experiment.txt)
 
+Change its extension from .txt -> .ort (experiment.txt -> experiment.ort)
 
 ## Home
 - Click "Start"
 
 ## Project
-- Click "Open an existing project"
-- Load the downloaded project file
+- Click "Continue"
+
+## Sample
+- Click "Continue"
+
+## Experiment
+- Click "Import experimental data" and open the downloaded and renamed experiment file
+- Click "Continue"
 
 ## Analysis
-- Enable fir of parameter 7 (Air-D2O-Si Layer Thickness)
-- Enable fir of parameter 8 (Air-D2O-Si Layer Roughness)
+- Click on Tab for "Extra controls"
+- Set Minimization method to "Bumps_lm"
+
+- Click on Tab for "Basic controls"
+- Enable fit D2O Layer Thickness
+- Enable fit D2O Roughness
 - Click "Start fitting"
 
 ## Before:
-![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/93e1beef-640f-48a8-ac66-95538f9864a1)
-After:
-![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/b62d31d2-6318-419b-b922-8eac13d7abe5)
+![image](https://github.com/user-attachments/assets/400adefc-89b0-4d15-a9b3-4da071db4c5f)
+
+## After:
+![image](https://github.com/user-attachments/assets/422802f2-14cd-4c20-9124-5f49a3e7ad8d)
 
