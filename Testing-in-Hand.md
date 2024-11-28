@@ -10,24 +10,31 @@ Start the installed application
 - Click "Start"
 
 ## Project
-- Click "Continue without a project"
+- Click "Continue"
 
 ## Sample
-- Click "Experiment" pane
 
 ### Displayed content:
-![image](https://github.com/easyScience/EasyReflectometryApp/assets/48797331/5227274f-3b54-4cf8-93f4-c50115ff43d7)
+![image](https://github.com/user-attachments/assets/2f773d5e-c4f0-447b-af1f-b003dbfd3f39)
+
+Click the SLD Tab in the graph window
+
+### Displayed content:
+![image](https://github.com/user-attachments/assets/7551d3c5-64a5-41f0-b2d3-f56cf5cbe31d)
 
 ### Surfactant table
-- Change type of `Superphase` from Multi-layer to `Surfactant Layer`
+- Change type of `Subphace` from Multi-layer to `Surfactant Layer`
 ![image](https://github.com/user-attachments/assets/b2942c5f-d484-4990-9998-20faa225b72c)
 
 - Confirm that the surfactant table displays correctly
 - Confirm graph change
-![image](https://github.com/user-attachments/assets/cdda9a2d-dc59-445c-be19-d291322017a8)
+![image](https://github.com/user-attachments/assets/1905f7de-7e0f-4e3c-99c9-b585ceb70227)
+
+- Click "Continue"
 
 ## Experiment
-- Click "Continue without experiment data"
+
+- Click "Continue"
 
 ## Other tests
 Ensure that "Analysis" and "Summary" panes are clickable
